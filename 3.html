@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Hello Malformed HTML5 World</title>
+</head>
+<body>
+	<!-- note bad close tag below -->
+	<h1>Hello Malformed HTML5</h1>
+	<! --Unknown tag found here -->
+		<p>Welcome to the <danger>future</danger> of markup</p>
+		<!--missing </body> -->
+
+<!--Error: Element danger not allowed as child of element p in this context. -->
+</html>
