@@ -66,6 +66,326 @@
         <p>This             is an example.</p>
         <!-- Example, after Pre Tag-->
          <pre>This               is an example.</pre>
+         <hr>
+         <hr>
+         <br><br><br>
+
+
+         <!--Sementic tags are those tags which contains those tags which shows its meaning by itself like header tag, footer tag, etc whereas nonsemantic tag are those tags which does not indicate its meaning by itself like div tag, etc.-->
+         <!--for the good SEO and systemetic Webpage, Header, Main, and footer tag must be used.-->
+         <!--Header, Main, Footer-->
+         <header>
+            <h1>My protfolio</h1>
+            <p><i>Introduction</i></P>
+            <pre>
+                <p><b>github_page        Linked_page         Facebook_page</b></p>
+            </pre>
+         </header>
+         <hr>
+         <hr>
+
+         <main>
+            <!--Section tag is used to make different sections in the main tag-->
+            <section>
+                <p><b><u>Educational Details</u></b></p>
+                Education:  <br>
+                Institute:  <br>
+                Graduation Year:<br><br>
+
+                Education: <br>
+                Institute: <br>
+                Graduation year: <br><br>
+
+            </section>
+            <hr>
+            <section>
+                <p><b><u>Experience Details</u></b></p>
+                Role: <br>
+                Company: <br>
+                Experience: <br><br>
+
+                Role: <br>
+                Company: <br>
+                Experience: <br><br>
+
+            </section>
+            <hr>
+
+            <!--Article tag is used to make different articles on the page-->
+            <article>
+                <p><b><u>Strengths and Weakness</u></b></p>
+                <p><b>Strength:</b> My Strength is........</p>
+                <P><b>Weakness:</b> My weakness is........</P>
+
+
+            </article><br>
+
+
+            <!--Aside tag is used to make content aside main content such as advertisements (ads)-->
+            <aside>
+                <P><b>The advertisement will be placed here.</b></P>
+
+            </aside>
+
+
+         </main>
+         <footer>
+            <h5>Contact me: jaiswalbikash@protonmail.com</h5>
+
+         </footer>
+         <hr>
+         <hr>
+         <!--Anchor Tag to open link in new tab (target="_main" or target="_blank" allows the browser to open link in new page)-->
+         <a href="https://google.com" target="_main">Google</a><br>
+         <!--Anchor tag with clickable image and in new tab-->
+         <a href="https://google.com" target="_main"><img src ="humaneye.png" alt="humaneye" height = "25" weight = "25"></a>
+
+         <!--Div tag works like a container (box) that takes full width-->
+         <Div>
+            <p>Hello</p>
+            <p>Hi</p>
+            <p>Chao</p>
+         </Div>
+         <div>
+            <p>Bye</p>
+            <p>Goodbye</p>
+            <p>Chao</p>
+         </div>
+         <!--Span Tag also works like a container (box) that takes width for the text only-->
+         <span>
+            <p>Hello</p>
+            <P>Hi</P>
+            <P>Chao</P>
+         </span>
+         <Span>
+            <p>Bye</p>
+            <p>Goodbye</p>
+            <p>Chao</p>
+         </Span>
+         <hr>
+         <hr>
+         <!--List in HTML. There are two types of list in HTML. They are:-->
+         <!--Unordered list that presents data into bullet points-->
+         <ul>
+            <li>Apple</li>
+            <!--Sublist under list-->
+            <ul>
+                <li>Fuji</li>
+                <li>Royal Gala</li>
+                <li>Pink Ledy</li>
+            </ul>
+            <li>Mango</li>
+            <li>Orange</li>
+         </ul>
+         <!--Ordered list that prints data into sequence like 1, 2, 3, 4, 5, .... or I, II, III, IV, V, .....-->
+         <ol>
+            <li>Apple</li>
+            <!--Sublist under list-->
+            <ol>
+                <li>Fuji</li>
+                <li>Royal Gala</li>
+                <li>Pink Ledy</li>
+            </ol>
+            <li>Mango</li>
+            <li>Organge</li>
+         </ol>
+         <hr>
+         <hr>
+         <!--Tables in HTML. It represents data into table.-->
+         <!--tr tag used to display table row-->
+         <!--td tag used to display data in table-->
+         <!--th used to display header of table-->
+         <!--Caption (name) for the table-->
+         <table>
+            <!--caption (name) of the table-->
+            <caption>Student Data</caption>
+            <!--first row-->
+            <tr>
+                <!--headings-->
+                <th>Name</th>
+                <th>Roll No.</th>
+                <th>Class</th>
+            </tr>
+            <!--Second row-->
+            <tr>
+                <!--data in the row-->
+                <td>Shardha</td>
+                <td>1664</td>
+                <td>unknown</td>
+            </tr>
+         </table>
+         <br>
+         <hr>
+
+         <!--theads and tbody in tables.-->
+         <!--thead is used to wrap table head whereas tbody is used to wrap table body-->
+         <table>
+            <caption>Student Data</caption>
+            <thead>
+                <tr>
+                <th>Name</th>
+                <th>Roll No.</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Shardha</td>
+                    <td>1664</td>
+                </tr>
+            </tbody>
+
+         </table>
+         <br>
+         <hr>
+         <!--colspan in Table, it mergs the columns in table same like exel sheet-->
+         <table>
+            <caption>Student Data</caption>
+            <thead>
+                <tr>
+                    <!--merging student name and data column together into Student Information-->
+                    <th colspan="2"> Student Information</th>
+
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Shardha</td>
+                    <td>1664</td>
+                </tr>
+            </tbody>
+         </table>
+         <br>
+         <hr>
+         <hr>
+         <br>
+
+         <!--Form in HTML, it collects data from the user. Examples are signup, login, help request, contact me, comment, feedback, etc-->
+         <form action="/action.php">
+            <p><b>User ID: </b></p> 
+            <input type="text" placeholder="User ID">
+            <p><b>Password: </b></p>
+            <input type="password" placeholder="Password"><br><br>
+            <!--button-->
+            <input type="Submit" value="Submit">
+         </form>
+         <hr>
+
+
+         <!--Radio buttons in Form, it allows user to select one option among multiple options-->
+         <form>
+            <p><b>Which is the capital of Australia?</b></p>
+            <!--input = for taking input, type = input type, name = like variable to store value, value = value of the name, display text, display text and value must be same.-->
+            <input type="radio" value="Sydney" name="Capital">Sydney<br>
+            <input type="radio" value="Melborne" name="Capital">Melborne<br>
+            <input type="radio" value="Canbera" name="Capital">Canbera<br>
+            <input type="radio" value="Darwin" name="Capital">Darwin<br><br>
+            <!--button-->
+            <input type="Submit" value="Submit">
+         </form>
+         <hr>
+         <!--labels in Form, it allows user to select option by clicking either button or text of that button-->
+         <form>
+            <p><b>Which is the capital of Australia? (radio button)</b></p>
+            <!--for="1" get input with id="1"-->
+            <label for="1">
+            <input type="radio" value="Sydney" name="Capital" id="1">Sydney
+            </label><br>
+            <!--for="2" get input with id="2"-->
+            <label for="2">
+            <input type="radio" value="Melborne" name="Capital" id="2">Melborne
+            </label><br>
+            <!--for="3" get input with id="3"-->
+            <label for="3">
+            <input type="radio" value="Canbera" name="Capital" id="3">Canbera
+            </label><br>
+            <!--for="4" get input with id="4"-->
+            <label for="4">
+            <input type="radio" value="Darwin" name="Capital" id="4">Darwin
+            </label><br><br>
+            <!--button-->
+            <input type="submit" value="Submit">
+         </form>
+         <hr>
+         
+         <!--class and Id in form, class is a group of elements where ID is a ID assigned to the group.-->
+         <!--a div container is created with group of fruits having id="01"-->
+         <div id="01" class="Fruits">
+            <ul>
+                <li>apple</li>
+                <li>Mango</li>
+                <li>banana</li>
+            </ul>
+         </div>
+         <!--another div container is created with class (group) of vegitables having id="02"-->
+         <div id="02" class="Vegitables">
+            <ul>
+                <li>Spinach</li>
+                <li>Radish</li>
+                <li>Carrot</li>
+            </ul>
+
+         </div><br>
+         <hr>
+         <hr>
+
+         <!--Checkbox buttons in form, it is used for multiple selection-->
+         <form>
+
+         
+         <p><b>Select your subjects (checkbox)</b></p>
+         <label for="010">
+            <input type="checkbox" value="Science" name="Subjects" id="101">Science
+         </label><br>
+         <label for="011">
+            <input type="checkbox" value="Math" name="Subjects" id="011">Math
+         </label><br>
+         <label for="012">
+            <input type="checkbox" value="English" name="Subjects" id="102">English
+         </label><br>
+         <label for="013">
+            <input type="checkbox" value="Nepali" name="Subjects" id="013">Nepali
+         </label><br>
+         <label for="014">
+            <input type="checkbox" value="Health" name="Subjects" id="014">Health
+         </label><br><br>
+            <input type="submit" value="Submit">
+         <hr>
+         <hr>
+
+
+         <!--Feedback or comment box-->
+         <textarea name="feedback" id="106" placeholder="Type your feedback here.">Feedback</textarea><br>
+         <textarea name="feedback" i="107" placeholder="Type your feedback here." rows="8">Feedback</textarea>
+         <hr>
+         <hr>
+
+         <!--Dropdown button in form, it is used for selecting specific option from long list.-->
+         <p><b>Please select your location. (Dropdown)</b></p>
+         <Select name="City">
+            <option value="Delhi">Delhi</option>
+            <option value="Banglore">Banglore</option>
+            <option value="Pune">Pune</option>
+            <option value="Patna">Patna</option>
+         </Select>
+         <hr>
+         <hr>
+         </form>
+         
+         <!--ifram tag is used to add a website in webbpage-->
+         <iframe src="https://wikipedia.com"></iframe>
+
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/HcOc7P5BMi4?si=l_uoMKrYbaWjg8aT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+         <!--Video tag is used to display video on the webpage in which controls allows user to play video, height and width allows to change the screensize, loop allows to loop the video, autopaly allows to play the video automatically-->
+         <video width="560" height="315" src="myvideo.mp4" controls>MyVideo</video>
+
+
+
+
+
+
+
+
 
 
 
